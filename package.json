@@ -1,0 +1,16 @@
+{
+  "name": "alnasr-motors-invoices",
+  "version": "1.0.0",
+  "description": "نظام فواتير المبيعات - شركة النصر للدراجات النارية",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo 'Web assets ready'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
